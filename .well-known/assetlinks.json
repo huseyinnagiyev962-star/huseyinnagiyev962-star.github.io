@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.huseyinnagiyev.iqfutbol",
+        "sha256_cert_fingerprints": ["7F:D6:48:2B:70:CD:E1:03:96:6D:C0:43:6B:FF:64:80:14:04:AD:15:7E:CF:65:1C:21:5A:1C:81:F4:93:28:43"]
+      }
+    }]
