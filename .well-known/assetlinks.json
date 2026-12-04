@@ -1,8 +1,0 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "com.filmaz.app",
-    "sha256_cert_fingerprints": ["4F:22:44:DB:37:3A:15:01:EB:DB:ED:A6:1A:CD:00:85:66:24:5C:D0:17:79:E9:10:D7:DF:96:FA:C3:10:EF:31"]
-  }
-}]
