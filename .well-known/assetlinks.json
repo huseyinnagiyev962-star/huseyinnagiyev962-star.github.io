@@ -1,8 +1,11 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.huseyinnagiyev.iqfutbol",
-        "sha256_cert_fingerprints": ["7F:D6:48:2B:70:CD:E1:03:96:6D:C0:43:6B:FF:64:80:14:04:AD:15:7E:CF:65:1C:21:5A:1C:81:F4:93:28:43"]
-      }
-    }]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.huseyinnagiyev.iqfutbol",
+      "sha256_cert_fingerprints":
+        ["7B:53:06:AA:F9:0B:5B:49:83:2D:B3:2C:23:20:C7:89:E3:D6:B7:3D:DE:00:05:16:37:B6:58:D2:73:BA:91:C0"]
+    }
+  }
+]
